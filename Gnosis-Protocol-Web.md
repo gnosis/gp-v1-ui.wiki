@@ -21,7 +21,7 @@ Also, may be interested in:
 * [Mainnet Smart Contract](https://etherscan.io/address/0x6F400810b62df8E13fded51bE75fF5393eaa841F#code)
 * [Rinkeby Smart Contract](https://rinkeby.etherscan.io/address/0xC576eA7bd102F7E476368a5E98FA455d1Ea34dE2#code)
 * [CLI (Command Line Interface) - @gnosis/dex-cli](https://github.com/gnosis/dex-cli) 
-* [Subgraph API](https://thegraph.com/explorer/subgraph/gnosis/protocol)
+* [Subgraph API](https://thegraph.com/explorer/subgraph/gnosis/protocol) + [@gnosis/dex-subgraph](https://github.com/gnosis/dex-subgraph) 
 * [Visualization tools @gnosis/dex-visualization-tools](https://github.com/gnosis/dex-visualization-tools)
 * [Zerion](https://github.com/zeriontech/defi-sdk)
 
