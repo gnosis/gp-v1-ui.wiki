@@ -2,7 +2,7 @@
 
 Gnosis Protocol is a fully permissionless DEX that enables ring trades to maximize liquidity. [Read more here](https://docs.gnosis.io/protocol/)
 
-# 🔪 Forks
+# 🍴 Forks
 Any project forking the web has to:
 * 📄 [Setup its own config](https://github.com/gnosis/dex-react#config): Make sure you understand all the possible configurations
 * 🆔 [Select its own App ID](https://github.com/gnosis/dex-react/wiki/App-Ids-for-Forks): The configuration requires to have a different App ID for every fork. Check out which is the next available ID and edit the [wiki page](https://github.com/gnosis/dex-react/wiki/App-Ids-for-Forks).
