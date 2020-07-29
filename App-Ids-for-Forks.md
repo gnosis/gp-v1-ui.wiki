@@ -6,4 +6,5 @@ Every transaction sends an additional payload with the app. This ID allows to tr
 |---------|------|
 | 01  | Gnosis Protocol Web (default for local development)  |
 | 02  | Mesa |
+| 03  | [Write in Discord to get the App Id](https://chat.gnosis.io) |
 
