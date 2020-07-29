@@ -22,7 +22,7 @@ Also, may be interested in:
 * [Rinkeby Smart Contract](https://rinkeby.etherscan.io/address/0xC576eA7bd102F7E476368a5E98FA455d1Ea34dE2#code)
 * [CLI (Command Line Interface) - @gnosis/dex-cli](https://github.com/gnosis/dex-cli) 
 * [Subgraph API](https://thegraph.com/explorer/subgraph/gnosis/protocol) + [@gnosis/dex-subgraph](https://github.com/gnosis/dex-subgraph) 
-* [Visualization tools @gnosis/dex-visualization-tools](https://github.com/gnosis/dex-visualization-tools)
+* [Visualization tools - @gnosis/dex-visualization-tools](https://github.com/gnosis/dex-visualization-tools)
 * [Zerion](https://github.com/zeriontech/defi-sdk)
 
 # 👀 3rd party integrations: Data in Gnosis Protocol
