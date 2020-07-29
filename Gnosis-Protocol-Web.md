@@ -2,10 +2,6 @@
 
 Gnosis Protocol is a fully permissionless DEX that enables ring trades to maximize liquidity. [Read more here](https://docs.gnosis.io/protocol/)
 
-## Related projects
-* [Smart Contract](https://github.com/gnosis/dex-contracts) (Mainnet, Rinkeby)
-* [dex-js library](https://github.com/gnosis/dex-js)
-
 ## Forks of this Dapp
 Anyone forking this open source project may be interested in:
 * [Setup your own config](https://github.com/gnosis/dex-react#config): Make sure you understand all the possible configurations
