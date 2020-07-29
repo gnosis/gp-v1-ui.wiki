@@ -4,8 +4,8 @@ Gnosis Protocol is a fully permissionless DEX that enables ring trades to maximi
 
 ## 🔪 Forks
 Anyone project forking the web has to:
-* 📄 [Setup your own config](https://github.com/gnosis/dex-react#config): Make sure you understand all the possible configurations
-* 🆔 Select his own App ID
+* 📄 [Setup it's own config](https://github.com/gnosis/dex-react#config): Make sure you understand all the possible configurations
+* 🆔 [Select it's own App ID](https://github.com/gnosis/dex-react/wiki/App-Ids-for-Forks): The configuration requires to have a different App ID for every fork. Check out which is the next available ID and edit the [wiki page](https://github.com/gnosis/dex-react/wiki/App-Ids-for-Forks).
 
 Also, may be interested in:
 * 🤖[Telegram Bot](https://docs.gnosis.io/protocol/docs/tutorial-telegram-bot/): Companion Telegram bot for the web, that allows to create your own channel for notifications about new orders in the protocol. The messages include a link to fill the order using a configurable link to the forked web.
