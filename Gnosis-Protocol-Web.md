@@ -5,7 +5,7 @@ Gnosis Protocol is a fully permissionless DEX that enables ring trades to maximi
 ## Forks of this Dapp
 Anyone forking this open source project may be interested in:
 * [Setup your own config](https://github.com/gnosis/dex-react#config): Make sure you understand all the possible configurations
-* [Telegram Bot](https://docs.gnosis.io/protocol/docs/tutorial-telegram-bot/): There's a companion Telegram bot for the web, that allows to create your own channel for notifications about new orders in the protocol. The messages include a link to fill the order using a configurable link to the forked web.
+* [Telegram Bot](https://docs.gnosis.io/protocol/docs/tutorial-telegram-bot/): Companion Telegram bot for the web, that allows to create your own channel for notifications about new orders in the protocol. The messages include a link to fill the order using a configurable link to the forked web.
 * [List tokens in Gnosis Protocol](https://docs.gnosis.io/protocol/docs/addtoken1/): Anyone can list any token compliant with the ERC-20 technical standard. For a token to be tradeable on the protocol, first it must be listed. Once listed on the protocol, a token cannot be unlisted.
 * [Setup a Custom Market Maker - CMM](https://docs.gnosis.io/protocol/docs/tutorial-cmm/): allows you to set multiple limit orders at custom price brackets and passively provide liquidity on Gnosis Protocol
 * Remember to bring back functionality to the community. Code in form of PRs are really appreciated
