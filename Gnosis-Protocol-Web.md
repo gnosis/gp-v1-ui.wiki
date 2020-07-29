@@ -31,7 +31,7 @@ Also, may be interested in:
   * [Trader information](https://explore.duneanalytics.com/public/dashboards/GjrWxuYB6UIawCC1MvmfmFlfHsQQzUo3hwTrmR7l)
   * [Historic prices](https://explore.duneanalytics.com/dashboard/kpi-prices?p_symbol=WETH&p_w4245_dt.start=2020-07-05&p_w4245_dt.end=2020-07-10)
 * [Coingecko](https://www.coingecko.com/es/intercambios/gnosis-protocol)
-* [Defi Pulse](https://defipulse.com/gnosis-protocol): Not yet published, see https://github.com/ConcourseOpen/DeFi-Pulse-Adapters
+* [Defi Pulse](https://defipulse.com/gnosis-protocol): Not yet published, see <https://github.com/ConcourseOpen/DeFi-Pulse-Adapters/pull/72>
 * [Dapp Radar](https://dappradar.com/ethereum/exchanges/gnosis-protocol)
 * [CoinMarketCap](https://coinmarketcap.com/exchanges/gnosis-protocol/)
 
