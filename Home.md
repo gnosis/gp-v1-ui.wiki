@@ -1,4 +1,3 @@
-# Gnosis Protocol Web
 **Gnosis Protocol Web** is an Open Source interface for Gnosis Protocol.
 
 Gnosis Protocol is a fully permissionless DEX that enables ring trades to maximize liquidity. [Read more here](https://docs.gnosis.io/protocol/)
