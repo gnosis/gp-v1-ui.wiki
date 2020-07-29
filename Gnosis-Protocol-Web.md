@@ -2,7 +2,7 @@
 
 Gnosis Protocol is a fully permissionless DEX that enables ring trades to maximize liquidity. [Read more here](https://docs.gnosis.io/protocol/)
 
-## Forks of this Dapp
+## 🔪 Forks of this Dapp
 Anyone forking this open source project may be interested in:
 * [Setup your own config](https://github.com/gnosis/dex-react#config): Make sure you understand all the possible configurations
 * [Telegram Bot](https://docs.gnosis.io/protocol/docs/tutorial-telegram-bot/): Companion Telegram bot for the web, that allows to create your own channel for notifications about new orders in the protocol. The messages include a link to fill the order using a configurable link to the forked web.
@@ -10,11 +10,11 @@ Anyone forking this open source project may be interested in:
 * [Setup a Custom Market Maker - CMM](https://docs.gnosis.io/protocol/docs/tutorial-cmm/): allows you to set multiple limit orders at custom price brackets and passively provide liquidity on Gnosis Protocol
 * Remember to bring back functionality to the community. Code in form of PRs are really appreciated
 
-## Learn more about Gnosis Protocol
+# 📚Learn more about Gnosis Protocol
 * [Developer portal](https://docs.gnosis.io/protocol): Web with an introduction to the protocol, use cases, documentation and some useful tutorials
 * [Smart Contract](https://github.com/gnosis/dex-contracts): Smart Contracts for the protocol
 
-## Data in Gnosis Protocol: Tools / APIs
+# 🛠 Tools / APIs: Query/Operate in Gnosis Protocol
 * [Mainnet Smart Contract](https://etherscan.io/address/0x6F400810b62df8E13fded51bE75fF5393eaa841F#code)
 * [Rinkeby Smart Contract](https://rinkeby.etherscan.io/address/0xC576eA7bd102F7E476368a5E98FA455d1Ea34dE2#code)
 * [CLI (Command Line Interface) - @gnosis/dex-cli](https://github.com/gnosis/dex-cli) 
@@ -22,7 +22,7 @@ Anyone forking this open source project may be interested in:
 * [Visualization tools @gnosis/dex-visualization-tools](https://github.com/gnosis/dex-visualization-tools)
 * [Zerion](https://github.com/zeriontech/defi-sdk)
 
-## Data in Gnosis Protocol: 3rd party integrations
+# 👀 3rd party integrations: Data in Gnosis Protocol
 * Protocol info - Dune analytics: 
   * [Gnosis Protocol General](https://explore.duneanalytics.com/public/dashboards/ZGPuC2oB9yainys924GW6G280Pmaq0HBB7sk7ABP)
   * [Trader information](https://explore.duneanalytics.com/public/dashboards/GjrWxuYB6UIawCC1MvmfmFlfHsQQzUo3hwTrmR7l)
@@ -32,15 +32,13 @@ Anyone forking this open source project may be interested in:
 * [Dapp Radar](https://dappradar.com/ethereum/exchanges/gnosis-protocol)
 * [CoinMarketCap](https://coinmarketcap.com/exchanges/gnosis-protocol/)
 
-## Prices and order book
+# 💶 Prices and order book
 * [Price Estimator - @gnosis/dex-price-estimator](https://github.com/gnosis/dex-price-estimator): Return the current order book, or price for a given volume of a token. Takes ring trades into account.
 * Examples:
    * Price example: <https://dex-price-estimator.gnosis.io/api/v1/markets/4-7/estimated-buy-amount/1000000000000000000?atoms=true>
    * Order Book: <https://dex-price-estimator.gnosis.io/api/v1/markets/4-7?atoms=true&hops=2>
 
-
-
-## Solvers
+# 🤖 Solvers
 * [Open Solver](@gnosis/dex-open-solver)
 
 
