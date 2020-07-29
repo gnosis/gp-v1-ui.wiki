@@ -41,7 +41,7 @@ Also, may be interested in:
    * Price example: <https://dex-price-estimator.gnosis.io/api/v1/markets/4-7/estimated-buy-amount/1000000000000000000?atoms=true>
    * Order Book: <https://dex-price-estimator.gnosis.io/api/v1/markets/4-7?atoms=true&hops=2>
 
-⚠️ The endpoints above, require to specify the market as `<base_token>/<quote_token>`, and the token need to be pre-registered in Gnosis Protocol. The token is specified by it's ID. To get the ID of any listed token, read [here](https://docs.gnosis.io/protocol/docs/addtoken6/).
+⚠️ The endpoints above, require to specify the market as `<base_token>-<quote_token>`, and the token need to be pre-registered in Gnosis Protocol. The token is specified by it's ID. To get the ID of any listed token, read [here](https://docs.gnosis.io/protocol/docs/addtoken6/).
 
 # 🤖 Solvers
 * [Open Solver - @gnosis/dex-open-solver](https://github.com/gnosis/dex-open-solver): Open Source code for finding the optimal exchange rate and buy amounts for a set of orders and counter-orders between two tokens.
