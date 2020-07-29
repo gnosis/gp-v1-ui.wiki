@@ -2,11 +2,11 @@ The `APP ID` is a required [config parameter](https://github.com/gnosis/dex-reac
 
 Every transaction sends an additional payload with the app. This ID allows to track the app where a transaction comes from.
 
-| APP ID  | APP  |
-|---------|------|
-| 01  | Gnosis Protocol Web (default for local development)  |
-| 02  | Mesa |
-
+| APP ID  | APP                                                  |
+|---------|------------------------------------------------------|
+| 01      | Gnosis Protocol Web (default for local development)  |
+| 02      | Mesa                                                 |
+| 03      | Dia                                                  |
 
 # ❓ How to get your App Id
 Write in our [Discord Community Chat](https://chat.gnosis.io) to get the App Id.
