@@ -52,9 +52,11 @@ If you use Visual Studio Code, it's recommended to install [Prettier - Code form
 ```
 
 # Testnet faucets
+Test faucets allow to get some tokens for using them in a testnet.
 
-In order to get testing tokens, read up on the information here:
-[faucet](./docs/faucet-info.md)
+Gnosis Protocol is deployed and fully functional in Rinkeby testnet.
+
+Read more [here](https://github.com/gnosis/dex-react/wiki/Testnet-faucets).
 
 # Customizing components
 **Gnosis Protocol Web** allows to redefine any React component, so you can add new pages, modify the existing ones, or modify the layout and styles.
