@@ -1,4 +1,4 @@
-**Test faucets** allow to get some tokens for testing in a testnet.
+**Test faucets** allow to get some tokens for using them in a testnet.
 
 Gnosis Protocol is deployed and fully functional in Rinkeby testnet.
 
