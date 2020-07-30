@@ -144,7 +144,7 @@ Where:
 
 **Note**: Both values can be provided as environment variables. Respectively, `INFURA_ID` and `ETH_NODE_URL`.
 
-### exchangeContractConfig
+## exchangeContractConfig
 
 Exchange contract config. Used for narrowing down event queries.
 
@@ -164,7 +164,7 @@ Where:
 - `networkId` is a number, such as `1` for Mainnet, `4` for Rinkeby and so on.
 - `blockNumber` is the block where contract was deployed to given network
 
-### Wallet connect
+## Wallet connect
 
 Config for wallet connect. Allows to set a different bridge.
 
@@ -177,7 +177,7 @@ walletConnect:
 
 Alternatively you can set the bridge by declaring the env var `WALLET_CONNECT_BRIDGE` that would take precedence over the config.
 
-### transactions
+## transactions
 
 Transactions config. Used to apply some post-processing to every transaction submitted through the interface
 
