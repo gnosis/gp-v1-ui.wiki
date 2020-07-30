@@ -1,10 +1,10 @@
-Default app configs can be found on [the default config file](./config-default.yaml)
+**Gnosis Protocol Web** has some built-in configuration parameters, that allow, among other things to use your own token list, rebrand it, add new pages or modify the existing ones.
 
-We recommend against editing this file directly, though.
-
-If you wish to replace any default config, create a file named `config` inside the [`custom` folder](./custom).
-
-Both JSON and YAML formats are supported.
+# 📄 Create your config file
+* Default app configs can be found on [the default config file](./config-default.yaml)
+* We recommend against editing this file directly, though.
+* If you wish to replace any default config, create a file named `config` inside the [`custom` folder](./custom).
+* Both `JSON` and `YAML` formats are supported.
 
 Simply replace any config found on [config-default](./config-default.yaml).
 
@@ -13,19 +13,19 @@ Simply replace any config found on [config-default](./config-default.yaml).
 
 Below we provide details for each config.
 
-### `name`
+## `name`
 
 A single string that controls the page title and favicon metadata.
 
-### `logoPath`
+## `logoPath`
 
 Path to favicon logo.
 
-### `templatePath`
+## `templatePath`
 
 Path to the template html file.
 
-### `tcr`
+## `tcr`
 
 Tokens are dynamically loaded from the contract, but it might not be desirable to display everything in the interface.
 
@@ -66,7 +66,7 @@ Where:
 
 **Note**: For networks where a TCR contract is not provided, the tokens will not be filtered.
 
-### `dexPriceEstimator`
+## `dexPriceEstimator`
 
 Endpoints for service that provides price estimation and data for the orderbook graph.
 
@@ -88,7 +88,7 @@ Where:
 - `url_production` the endpoint for given `networkId` to use in production
 - `url_develop` the endpoint for given `networkId` to use in development (optional)
 
-### `theGraphApi`
+## `theGraphApi`
 
 Endpoints for Gnosis Protocol Subgraph.
 
@@ -108,7 +108,7 @@ Where:
 - `networkId` is a number, such as `1` for Mainnet, `4` for Rinkeby and so on.
 - `url` the endpoint for given `networkId`
 
-### defaultProviderConfig
+## defaultProviderConfig
 
 Endpoint for default Ethereum network provider.
 
