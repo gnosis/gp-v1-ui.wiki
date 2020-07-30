@@ -1,6 +1,8 @@
 **Gnosis Protocol Web** has some built-in configuration parameters, that allow, among other things to use your own token list, rebrand it, add new pages or modify the existing ones.
 
 # 📄 Create your config file
+The web has some default configuration. This configuration can be 
+
 * Default app configs can be found on [the default config file](./config-default.yaml)
 * We recommend against editing this file directly, though.
 * If you wish to replace any default config, create a file named `config` inside the [`custom` folder](./custom).
@@ -8,9 +10,10 @@
 
 Simply replace any config found on [config-default](./config-default.yaml).
 
-> **NOTE**: If you are forking the project, you might want to delete the [custom/.gitignore](custom/.gitignore) file so you
+> **⚠️ NOTE**: If you are forking the project, you might want to delete the [custom/.gitignore](custom/.gitignore) file so you
 > can commit a config file and components inside the custom directory.
 
+# Config Parameters 
 Below we provide details for each config.
 
 ## `name`
