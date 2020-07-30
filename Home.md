@@ -2,8 +2,8 @@
 
 Gnosis Protocol is a fully permissionless DEX that enables ring trades to maximize liquidity. [Read more here](https://docs.gnosis.io/protocol/)
 
-# 🍴 Forks
-**Gnosis Protocol Web** can be forked, this way any project can use its own token list, rebrand it, add new pages or modify the existing ones.
+# 🍴Fork it
+The web can be forked. This way any project can use its own token list, rebrand it, add new pages or modify the existing ones.
 
 Read more [here](https://github.com/gnosis/dex-react/wiki/Fork-project).
 
