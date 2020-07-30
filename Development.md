@@ -33,21 +33,8 @@ AUTOCONNECT=false yarn start
 
 Alternatively, if you want to persist this behaviour add the env var into a local `.env` file (i.e. use [.env.example](.env.example) as a template).
 
-## Build app
 
-```bash
-yarn build
-```
-
-Static files will be generated inside the `./dist` dir.
-
-## Run tests
-
-```bash
-yarn test
-```
-
-## Automatically fixing code
+# Automatically fixing code
 
 Manually, by running:
 
@@ -64,12 +51,12 @@ If you use Visual Studio Code, it's recommended to install [Prettier - Code form
 }
 ```
 
-## Testnet faucets
+# Testnet faucets
 
 In order to get testing tokens, read up on the information here:
 [faucet](./docs/faucet-info.md)
 
-## Customizing components
+# Customizing components
 
 This app employs overrides from an alternative source (`custom/` directory) for easy swap in of imported files.
 
