@@ -25,6 +25,8 @@ A single string that controls the page title and favicon metadata.
 Identify the app. The IDs range from 1 until 256
 Every transaction sent to the blockchain will include the ID and some basic analytic info.
 
+`appId` can also be passed as an environment variable, e.g. `APP_ID=2 yarn start`. In which case it overrides the `appId` from config file.
+
 More info about this parameter can be found [here](https://github.com/gnosis/dex-react/wiki/App-Ids-for-Forks).
 
 ## `logoPath`
