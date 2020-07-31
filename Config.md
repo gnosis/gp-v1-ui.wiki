@@ -8,7 +8,7 @@ The web has some default configuration. This configuration can be
 * If you wish to replace any default config, create a file named `config` inside the [`custom` folder](./custom).
 * Both `JSON` and `YAML` formats are supported.
 
-Simply replace any config found on [config-default](/gnosis/dex-react/config-default.yaml).
+Simply replace any config found on [config-default](https://github.com/gnosis/dex-react/blob/develop/config-default.yaml).
 
 > **⚠️ NOTE**: If you are forking the project, you might want to delete the [custom/.gitignore](custom/.gitignore) file so you
 > can commit a config file and components inside the custom directory.
