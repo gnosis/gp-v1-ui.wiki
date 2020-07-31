@@ -1,4 +1,4 @@
-For forking <https://github.com/gnosis/dex-react>, you need to click on the "Fork" button in the top left corner of the web.
+For forking <https://github.com/gnosis/dex-react>, you need to click on the "Fork" button in the top left corner of the Github web.
 
 For more info, about how to fork a Github project, read <https://docs.github.com/en/github/getting-started-with-github/fork-a-repo>
 
