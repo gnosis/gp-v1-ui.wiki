@@ -22,42 +22,10 @@ A single string that controls the page title and favicon metadata.
 
 ## appId
 
-https://github.com/gnosis/dex-react/wiki/App-Ids-for-Forks
+Identify the app. The IDs range from 1 until 256
+Every transaction sent to the blockchain will include the ID and some basic analytic info.
 
-**Config format:**
-
-```yaml
-appId: number
-```
-
-`appId` is a positive integer <=99 included in sentinel hex value, which together with on-chain analytics flags is appended to transaction input data.
-
-Where:
-
-- `appId` is a p
-
-`appId` can also be passed as an environment variable, e.g. `APP_ID=2 yarn start`. In which case it overrides the `appId` from config file.
-
-So `SENTINEL = 'dec0de' + appId`, where `appId` is left-padded with 0 to length of 2.
-
-Following the `sentinel` are 6 digits: 2 for provider name, 1 for mobile or desktop flag, 2 for browser name, 1 for screen size.
-
-For example given
- - **fixed_sentinel** `'dec0de'` [🔗](src/utils/flagCodes.ts#L10)
- - **appId** 1, left-padded with 0 to length of 2, (01) [🔗](src/utils/flagCodes.ts#L12)
- - **provider** Metamask (01) [🔗](src/utils/flagCodes.ts#L30)
- - **desktop** (0) [🔗](src/utils/flagCodes.ts#L50)
- - **browser** Chrome (13) [🔗](src/utils/flagCodes.ts#L58)
- - XL(width >= 1200px) **screen size** (0) [🔗](src/utils/flagCodes.ts#L94)
-
-Input data for each transaction would have a tail of
-
-```
-<sentinel><provider:2><mobile_or_desktop:1><browser:2><screen_size:1>
-
-dec0de01010130
-```
-
+More info about this parameter can be found [here](https://github.com/gnosis/dex-react/wiki/App-Ids-for-Forks).
 
 ## `logoPath`
 
