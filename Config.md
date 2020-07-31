@@ -3,9 +3,9 @@
 # 📄 Create your config file
 The web has some default configuration. This configuration can be 
 
-* Default app configs can be found on [the default config file](./config-default.yaml)
+* Default app configs can be found on [the default config file](https://github.com/gnosis/dex-react/blob/develop/config-default.yaml)
 * We recommend against editing this file directly, though.
-* If you wish to replace any default config, create a file named `config` inside the [`custom` folder](./custom).
+* If you wish to replace any default config, create a file named `config` inside the [`custom` folder](https://github.com/gnosis/dex-react/blob/develop/custom).
 * Both `JSON` and `YAML` formats are supported.
 
 Simply replace any config found on [config-default](https://github.com/gnosis/dex-react/blob/develop/config-default.yaml).
