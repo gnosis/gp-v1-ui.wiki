@@ -13,8 +13,6 @@ Anyone can get it's own App Id. Keep reading if you need one :)
 # ❓ How to get your App Id
 Write in our [Discord Community Chat](https://chat.gnosis.io) to get the App Id.
 
-`appId` is a positive integer <=99 included in sentinel hex value, which together with on-chain analytics flags is appended to transaction input data.
-
 
 # 📊 How is the appId used
 Every transaction sent to the blockchain will include, the `appId` and some analytics flags as an additional payload.
