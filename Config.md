@@ -10,7 +10,7 @@ The web has some default configuration. This configuration can be
 
 Simply replace any config found on [config-default](https://github.com/gnosis/dex-react/blob/develop/config-default.yaml).
 
-> **⚠️ NOTE**: If you are forking the project, you might want to delete the [custom/.gitignore](custom/.gitignore) file so you
+> **⚠️ NOTE**: If you are forking the project, you might want to delete the [custom/.gitignore](https://github.com/gnosis/dex-react/blob/develop/custom/.gitignore) file so you
 > can commit a config file and components inside the custom directory.
 
 # ⚙️ Config Parameters 
