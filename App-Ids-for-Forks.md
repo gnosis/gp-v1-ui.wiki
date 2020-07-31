@@ -27,6 +27,7 @@ Where:
 * `appId` identifies the app
 * `analytics-data` are 6 digits: 2 for provider name, 1 for mobile or desktop flag, 2 for browser name, 1 for screen size.
 
+
 For example given
  - **fixed_sentinel** `'dec0de'` [🔗](src/utils/flagCodes.ts#L10)
  - **appId** 1, left-padded with 0 to length of 2, (01) [🔗](src/utils/flagCodes.ts#L12)
@@ -35,14 +36,10 @@ For example given
  - **browser** Chrome (13) [🔗](src/utils/flagCodes.ts#L58)
  - XL(width >= 1200px) **screen size** (0) [🔗](src/utils/flagCodes.ts#L94)
 
-Input data for each transaction would have a tail of
-
 ```
-<sentinel><provider:2><mobile_or_desktop:1><browser:2><screen_size:1>
-
-dec0de01010130
+i.e.
+<normal-payload>dec0de01010130
 ```
-
 
 # 🍴Learn more about forks
 The web can be forked. This way any project can use its own token list, rebrand it, add new pages or modify the existing ones.
