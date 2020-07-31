@@ -1,4 +1,4 @@
-The `APP ID` is a required [config parameter](https://github.com/gnosis/dex-react#config).
+The `APP ID` is a required [config parameter](https://github.com/gnosis/dex-react/wiki/Config).
 
 Every transaction sends an additional payload with the app. This ID allows to track the app where a transaction comes from.
 
