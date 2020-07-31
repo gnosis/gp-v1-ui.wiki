@@ -8,6 +8,8 @@ Every transaction sends an additional payload with the app. This ID allows to tr
 | 02      | Mesa                                                 |
 | 03      | Dia                                                  |
 
+Anyone can get it's own App Id. Keep reading if you need one :) 
+
 # ❓ How to get your App Id
 Write in our [Discord Community Chat](https://chat.gnosis.io) to get the App Id.
 
