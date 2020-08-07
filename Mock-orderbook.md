@@ -41,4 +41,4 @@ dexPriceEstimator:
 Edit the file `./orders` in `dex-pg`
 
 ## Restart the web
-Restart the web and go to <http://localhost:8080/book>
+Restart the web and go to <http://localhost:8080/trade/WETH-USDC> or <http://localhost:8080/book>
