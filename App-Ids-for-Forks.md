@@ -13,6 +13,16 @@ Anyone can get it's own App Id. Keep reading if you need one :)
 # ❓ How to get your App Id
 Write in our [Discord Community Chat](https://chat.gnosis.io) to get the App Id.
 
+Message example:
+
+```
+Hello, I'm forking Gnosis Protocol Frontend, I would love to get an APP ID assiged from https://github.com/gnosis/dex-react/wiki/App-Ids-for-Forks 
+Name: <your-name>
+Project: <project_name>
+Url for the project: <website>
+Any additional information: <add any relevant information, like why you want to fork the front end, and what are your plans>
+```
+
 
 # 📊 How is the appId used
 Every transaction sent to the blockchain will include, the `appId` and some analytics flags as an additional payload.
