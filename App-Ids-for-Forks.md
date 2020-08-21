@@ -16,6 +16,7 @@ Write in our [Discord Community Chat](https://chat.gnosis.io) to get the App Id.
 Message example:
 
 ```
+
 Hello, I'm forking Gnosis Protocol Frontend, I would love to get an APP ID assiged from https://github.com/gnosis/dex-react/wiki/App-Ids-for-Forks 
 
 * Name: <your-name>
