@@ -17,8 +17,9 @@ Message example:
 
 ```
 
-Hello, I'm forking Gnosis Protocol Frontend, I would love to get an APP ID assiged from https://github.com/gnosis/dex-react/wiki/App-Ids-for-Forks 
+Hello, I'm forking Gnosis Protocol Frontend, I would love to get an APP ID assiged in the wiki https://github.com/gnosis/dex-react/wiki/App-Ids-for-Forks 
 
+My project details are:
 * Name: <your-name>
 * Project: <project_name>
 * Url for the project: <website>
