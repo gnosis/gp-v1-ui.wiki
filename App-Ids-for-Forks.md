@@ -4,9 +4,10 @@ Every transaction sends an additional payload with the app. This ID allows to tr
 
 | APP ID  | APP                                                  |
 |---------|------------------------------------------------------|
-| 01      | Gnosis Protocol Web (default for local development)  |
+| 01      | Gnosis Protocol Web (default for local development)  |  
 | 02      | Mesa                                                 |
-| 03      | Dia                                                  |
+| 03      | Razor Network                                        |
+
 
 Anyone can get it's own App Id. Keep reading if you need one :) 
 
