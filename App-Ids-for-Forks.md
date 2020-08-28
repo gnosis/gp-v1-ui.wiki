@@ -7,6 +7,8 @@ Every transaction sends an additional payload with the app. This ID allows to tr
 | 01      | Gnosis Protocol Web (default for local development)  |  
 | 02      | Mesa                                                 |
 | 03      | Razor Network                                        |
+| 04      | StarCurve                                            |
+| 05      | Gnosis Safe App: CMM                                 |
 
 
 Anyone can get it's own App Id. Keep reading if you need one :) 
