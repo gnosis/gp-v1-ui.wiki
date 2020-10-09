@@ -22,10 +22,10 @@ Read more [here](https://github.com/gnosis/dex-react/wiki/Fork-project).
 * [Zerion](https://github.com/zeriontech/defi-sdk): SDK to access the Gnosis Protocol using Zerio framework
 
 # 🖧 Compatible Networks
-Gnosis Protocol Web is currently compatible with the networks listed below.
-* Mainnet
-* Rinkeby testnet
-* xDAI: List of compatible wallets can be found [here](https://www.xdaichain.com/for-users/wallets). For MetaMask specific setup information, please refer to [this article](https://www.xdaichain.com/for-users/wallets/metamask/metamask-setup)
+Gnosis Protocol Web is currently compatible with the networks listed below:
+* **Mainnet**
+* **Rinkeby testnet**
+* **xDAI**: List of compatible wallets can be found [here](https://www.xdaichain.com/for-users/wallets). For MetaMask specific setup information, please refer to [this article](https://www.xdaichain.com/for-users/wallets/metamask/metamask-setup)
 
 # 👀 3rd party integrations: Data in Gnosis Protocol
 * Protocol info - Dune analytics: 
