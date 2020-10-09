@@ -13,11 +13,12 @@ Read more [here](https://github.com/gnosis/dex-react/wiki/Fork-project).
 
 # 🛠 Tools / APIs: Query/Operate in Gnosis Protocol
 * [Mainnet Smart Contract](https://etherscan.io/address/0x6F400810b62df8E13fded51bE75fF5393eaa841F#code): Interact directly with the protocol
-* [Rinkeby Smart Contract](https://rinkeby.etherscan.io/address/0xC576eA7bd102F7E476368a5E98FA455d1Ea34dE2#code): Interact directly with the protocol in Rinkeby testnet
-* [CLI (Command Line Interface) - @gnosis/dex-cli](https://github.com/gnosis/dex-cli): Read-only CLI to query trades, orders, tokens and prices. Allows to export to CSV.
+* [Rinkeby Smart Contract](https://rinkeby.etherscan.io/address/0xC576eA7bd102F7E476368a5E98FA455d1Ea34dE2#code): Interact directly with the protocol on Rinkeby testnet
+* [xDAI Smart Contract](https://blockscout.com/poa/xdai/address/0x25B06305CC4ec6AfCF3E7c0b673da1EF8ae26313/read-contract): Interact directly with the protocol on the xDAI chain
+* [CLI (Command Line Interface) - @gnosis/dex-cli](https://github.com/gnosis/dex-cli): Read-only CLI to query trades, orders, tokens and prices. Allows to export to CSV
 * [Subgraph API](https://thegraph.com/explorer/subgraph/gnosis/protocol) + [@gnosis/dex-subgraph](https://github.com/gnosis/dex-subgraph): Public API to access orders, trades, tokens, prices and solutions
-* [Telegram Bot](https://docs.gnosis.io/protocol/docs/tutorial-telegram-bot/): Companion Telegram bot for the web, that allows to create your own channel for notifications about new orders in the protocol. The messages include a link to fill the order using a configurable link.
-* [Visualization tools - @gnosis/dex-visualization-tools](https://github.com/gnosis/dex-visualization-tools): Python script that allows to visualize solutions in a graph form.
+* [Telegram Bot](https://docs.gnosis.io/protocol/docs/tutorial-telegram-bot/): Companion Telegram bot for the web, that allows to create your own channel for notifications about new orders in the protocol. The messages include a link to fill the order using a configurable link
+* [Visualization tools - @gnosis/dex-visualization-tools](https://github.com/gnosis/dex-visualization-tools): Python script that allows to visualize solutions in a graph form
 * [Zerion](https://github.com/zeriontech/defi-sdk): SDK to access the Gnosis Protocol using Zerio framework
 
 # 👀 3rd party integrations: Data in Gnosis Protocol
